@@ -1,5 +1,5 @@
 # Welcome to the ssh-multiplexer wiki!
 
-## agenda
+## Agenda
 
-[Technical requirements](url)
+[Technical requirements](Union-Work-Place/ssh-multiplexer/wiki/Technical-requirements-%7C-ru)
